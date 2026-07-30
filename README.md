@@ -12,7 +12,7 @@ Proxy a CTA-2045 (EcoPort) Smart Grid Device onto the [Electrification Bus](http
 
 ## What it does
 
-A CTA-2045 appliance (an SGD, e.g. a water heater) speaks demand-response through a UCM. This service bridges that appliance onto eBus so any eBus/Homie 5 controller can read its telemetry and command demand-response events, published per the eBus [proxy](https://github.com/electrification-bus/specification/blob/main/data-models/proxy.md) and [water-heater](https://github.com/electrification-bus/specification/blob/main/data-models/water-heater.md) data models:
+A CTA-2045 appliance (an SGD, e.g. a water heater) speaks demand-response through a UCM. This service bridges that appliance onto eBus so any eBus/Homie 5 controller can read its telemetry and command demand-response events, published per the eBus [proxy](https://github.com/electrification-bus/specification/blob/main/devices/proxy.md) and [water-heater](https://github.com/electrification-bus/specification/blob/main/devices/water-heater.md) data models:
 
 ```
 ebus/5/{MAC}/       energy.ebus.device.bridge        (the UCM)
